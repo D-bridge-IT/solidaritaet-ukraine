@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Solidarität mit der Ukraine e.V. – Willich</title>
+<meta name="description" content="Solidarität mit der Ukraine e.V. (Willich): Kunst gegen den Krieg, Hilfstransporte, Projekte für geflüchtete Kinder. Spenden und mithelfen.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#ffffff; --bg2:#f5f7fb; --ink:#13213a; --muted:#5b6678; --line:#e3e8f0;
+    --blue:#0057b8; --blue-d:#003f87; --yellow:#ffd500; --yellow-soft:#fff4bf;
+    --card:#ffffff; --shadow:0 10px 30px rgba(19,33,58,.08);
+    --radius:18px; --max:1120px;
+  }
+  @media (prefers-color-scheme: dark){
+    :root:not([data-theme="light"]){
+      --bg:#0e1626; --bg2:#141f33; --ink:#eef2f8; --muted:#a3adbe; --line:#25324a;
+      --blue:#4d8ee6; --blue-d:#2f6fc7; --yellow:#ffd500; --yellow-soft:#3a3410;
+      --card:#182640; --shadow:0 10px 30px rgba(0,0,0,.35);
+    }
+  }
+  :root[data-theme="dark"]{
+    --bg:#0e1626; --bg2:#141f33; --ink:#eef2f8; --muted:#a3adbe; --line:#25324a;
+    --blue:#4d8ee6; --blue-d:#2f6fc7; --yellow:#ffd500; --yellow-soft:#3a3410;
+    --card:#182640; --shadow:0 10px 30px rgba(0,0,0,.35);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.6;font-size:17px}
+  h1,h2,h3{font-family:"Source Serif 4",Georgia,serif;line-height:1.15;margin:0 0 .5em;font-weight:600}
+  h1{font-size:clamp(2.1rem,5vw,3.6rem)}
+  h2{font-size:clamp(1.6rem,3.2vw,2.3rem)}
+  h3{font-size:1.2rem}
+  p{margin:0 0 1em}
+  a{color:var(--blue)}
+  .wrap{max-width:var(--max);margin:0 auto;padding:0 16px}
+  .draft{background:var(--yellow);color:#13213a;text-align:center;font-size:.85rem;padding:6px 16px;font-weight:600;letter-spacing:.02em}
+  header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  nav{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 0}
+  .brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font-weight:600}
+  .brand .flag{width:28px;height:20px;border-radius:4px;background:linear-gradient(var(--blue) 50%,var(--yellow) 50%);box-shadow:0 1px 3px rgba(0,0,0,.2)}
+  .brand span{font-family:"Source Serif 4",serif;font-size:1.05rem}
+  .links{display:none;gap:22px}
+  .links a{color:var(--muted);text-decoration:none;font-weight:500;font-size:.95rem}
+  .links a:hover{color:var(--ink)}
+  .lang{display:flex;border:1px solid var(--line);border-radius:999px;overflow:hidden}
+  .lang button{border:0;background:transparent;color:var(--muted);padding:6px 12px;cursor:pointer;font:inherit;font-size:.85rem;font-weight:600}
+  .lang button[aria-pressed="true"]{background:var(--ink);color:var(--bg)}
+  @media(min-width:900px){.links{display:flex}}
+  .btn{display:inline-block;padding:13px 22px;border-radius:999px;font-weight:600;text-decoration:none;border:2px solid transparent;transition:transform .15s,box-shadow .15s}
+  .btn:active{transform:translateY(1px)}
+  .btn-primary{background:var(--blue);color:#fff}
+  .btn-primary:hover{background:var(--blue-d)}
+  .btn-yellow{background:var(--yellow);color:#13213a}
+  .btn-ghost{border-color:var(--line);color:var(--ink)}
+  /* hero */
+  .hero{position:relative;overflow:hidden;padding:72px 0 64px;background:linear-gradient(180deg,var(--bg2),var(--bg))}
+  .hero .wrap{display:grid;gap:36px;align-items:center}
+  @media(min-width:900px){.hero .wrap{grid-template-columns:1.15fr .85fr}}
+  .kicker{display:inline-flex;align-items:center;gap:8px;font-size:.85rem;font-weight:600;color:var(--blue);text-transform:uppercase;letter-spacing:.08em;margin-bottom:14px}
+  .kicker::before{content:"";width:28px;height:3px;background:var(--yellow);border-radius:2px}
+  .lead{font-size:1.2rem;color:var(--muted);max-width:56ch}
+  .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+  .art{position:relative;aspect-ratio:1/1;max-width:440px;margin:0 auto;width:100%}
+  .art svg{width:100%;height:100%}
+  .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:40px}
+  .stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;text-align:center}
+  .stat b{display:block;font-family:"Source Serif 4",serif;font-size:1.8rem;color:var(--blue)}
+  .stat small{color:var(--muted);font-size:.8rem}
+  /* sections */
+  section{padding:72px 0}
+  section.alt{background:var(--bg2)}
+  .sec-head{max-width:66ch;margin-bottom:36px}
+  .sec-head p{color:var(--muted)}
+  .grid{display:grid;gap:20px}
+  @media(min-width:700px){.grid-3{grid-template-columns:repeat(3,1fr)}.grid-2{grid-template-columns:repeat(2,1fr)}}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:26px;box-shadow:var(--shadow)}
+  .card .ico{width:46px;height:46px;border-radius:12px;background:var(--yellow-soft);display:grid;place-items:center;margin-bottom:14px;color:var(--blue-d)}
+  .card p{color:var(--muted);margin:0}
+  /* urgent */
+  .urgent{border-left:6px solid var(--yellow);background:var(--card);border-radius:var(--radius);padding:28px;display:grid;gap:22px;box-shadow:var(--shadow)}
+  @media(min-width:900px){.urgent{grid-template-columns:1.2fr .8fr}}
+  .urgent ul{margin:0 0 1em;padding-left:1.2em;color:var(--muted)}
+  .pill{display:inline-block;background:var(--yellow);color:#13213a;font-size:.78rem;font-weight:700;padding:4px 10px;border-radius:999px;margin-bottom:10px;letter-spacing:.04em}
+  .box{background:var(--bg2);border-radius:14px;padding:20px;border:1px solid var(--line)}
+  .box b{display:block;margin-bottom:6px}
+  /* timeline */
+  .tl{list-style:none;margin:0;padding:0;position:relative}
+  .tl::before{content:"";position:absolute;left:11px;top:6px;bottom:6px;width:2px;background:var(--line)}
+  .tl li{position:relative;padding:0 0 30px 44px}
+  .tl li::before{content:"";position:absolute;left:4px;top:6px;width:16px;height:16px;border-radius:50%;background:var(--yellow);border:3px solid var(--blue)}
+  .tl time{display:block;font-size:.85rem;font-weight:700;color:var(--blue);letter-spacing:.04em;text-transform:uppercase}
+  .tl h3{margin:4px 0 6px}
+  .tl p{color:var(--muted);margin:0}
+  /* donate */
+  .donate{display:grid;gap:24px}
+  @media(min-width:900px){.donate{grid-template-columns:1fr 1fr}}
+  .iban{font-family:ui-monospace,Consolas,monospace;background:var(--bg2);border:1px dashed var(--line);border-radius:12px;padding:14px 16px;font-size:.95rem;word-break:break-all}
+  .note{font-size:.9rem;color:var(--muted)}
+  /* founder */
+  .founder{display:grid;gap:28px;align-items:center}
+  @media(min-width:900px){.founder{grid-template-columns:.9fr 1.1fr}}
+  .portrait{aspect-ratio:4/5;border-radius:var(--radius);background:linear-gradient(160deg,var(--blue) 0%,var(--blue-d) 60%,#13213a 100%);display:grid;place-items:center;color:#fff;text-align:center;padding:24px;position:relative;overflow:hidden}
+  .portrait::after{content:"";position:absolute;inset:auto -40px -40px auto;width:220px;height:220px;border-radius:50%;background:var(--yellow);opacity:.9}
+  .portrait div{position:relative;z-index:1}
+  .portrait b{font-family:"Source Serif 4",serif;font-size:1.5rem;display:block}
+  .portrait small{opacity:.85;font-size:.85rem}
+  .quote{font-family:"Source Serif 4",serif;font-size:1.35rem;border-left:4px solid var(--yellow);padding-left:18px;margin:18px 0}
+  .partners{display:flex;flex-wrap:wrap;gap:12px}
+  .partners span{border:1px solid var(--line);border-radius:999px;padding:8px 16px;font-size:.9rem;color:var(--muted);background:var(--card)}
+  /* contact */
+  form{display:grid;gap:14px}
+  label{font-size:.9rem;font-weight:600}
+  input,textarea,select{width:100%;padding:12px 14px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);font:inherit}
+  textarea{min-height:120px;resize:vertical}
+  footer{border-top:1px solid var(--line);padding:36px 0;color:var(--muted);font-size:.9rem}
+  footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:center}
+  .reveal{will-change:opacity,transform}
+  .sr{position:absolute;left:-9999px}
+</style>
+</head>
+<body>
+<div class="draft" data-i18n="draft">ENTWURF · Demo-Version einer Vereinsseite, erstellt von D-Bridge e.V. · Alle Angaben werden vor Veröffentlichung mit dem Verein abgestimmt</div>
+
+<header>
+  <div class="wrap">
+    <nav>
+      <a class="brand" href="#top"><i class="flag" aria-hidden="true"></i><span>Solidarität mit der Ukraine e.V.</span></a>
+      <div class="links">
+        <a href="#projekte" data-i18n="nav.projects">Projekte</a>
+        <a href="#aktion" data-i18n="nav.action">Aktuelle Aktion</a>
+        <a href="#chronik" data-i18n="nav.timeline">Chronik</a>
+        <a href="#verein" data-i18n="nav.about">Über uns</a>
+        <a href="#kontakt" data-i18n="nav.contact">Kontakt</a>
+      </div>
+      <div style="display:flex;gap:10px;align-items:center">
+        <div class="lang" role="group" aria-label="Sprache">
+          <button type="button" data-lang="de" aria-pressed="true">DE</button>
+          <button type="button" data-lang="uk" aria-pressed="false">UA</button>
+        </div>
+        <a class="btn btn-yellow" href="#spenden" data-i18n="nav.donate" style="padding:9px 16px">Spenden</a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <div class="kicker" data-i18n="hero.kicker">Willich · Kreis Viersen · seit 2022</div>
+        <h1 data-i18n="hero.title">Kunst gegen den Krieg. Hilfe, die ankommt.</h1>
+        <p class="lead" data-i18n="hero.lead">Wir bringen Ausstellungen ukrainischer Künstler nach Nordrhein-Westfalen, organisieren Hilfstransporte in die Ukraine und begleiten geflüchtete Kinder und Jugendliche in Willich.</p>
+        <div class="cta">
+          <a class="btn btn-primary" href="#spenden" data-i18n="hero.cta1">Jetzt spenden</a>
+          <a class="btn btn-ghost" href="#aktion" data-i18n="hero.cta2">Generator abgeben</a>
+        </div>
+        <div class="stats">
+          <div class="stat"><b>50</b><small data-i18n="stat.1">Kunstwerke aus Raketenteilen</small></div>
+          <div class="stat"><b>4</b><small data-i18n="stat.2">Ausstellungen 2023–2025</small></div>
+          <div class="stat"><b>12</b><small data-i18n="stat.3">Partner in Willich und NRW</small></div>
+        </div>
+      </div>
+      <div class="art" aria-hidden="true">
+        <svg viewBox="0 0 400 400" fill="none">
+          <defs>
+            <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0057b8"/><stop offset="1" stop-color="#003f87"/></linearGradient>
+          </defs>
+          <circle cx="200" cy="200" r="190" fill="url(#g1)"/>
+          <path id="sun" d="M120 240 a80 80 0 0 1 160 0 Z" fill="#ffd500"/>
+          <g id="dove" fill="#fff">
+            <path d="M150 215c20-30 60-45 95-40-10 8-18 20-20 32 20-6 42-2 58 12-24 2-44 14-56 32-14 20-40 28-64 20 14-8 24-22 26-38-16 4-30 0-39-18z"/>
+          </g>
+          <g id="petals" stroke="#ffd500" stroke-width="3" stroke-linecap="round" opacity=".9">
+            <line x1="200" y1="60" x2="200" y2="30"/><line x1="290" y1="95" x2="310" y2="75"/><line x1="110" y1="95" x2="90" y2="75"/>
+            <line x1="330" y1="180" x2="360" y2="180"/><line x1="70" y1="180" x2="40" y2="180"/>
+          </g>
+          <rect x="60" y="250" width="280" height="6" fill="#ffd500" rx="3"/>
+          <text x="200" y="300" text-anchor="middle" fill="#fff" font-family="Source Serif 4,Georgia,serif" font-size="22" font-weight="600">Waffen zu Kunst</text>
+          <text x="200" y="326" text-anchor="middle" fill="#ffd500" font-family="Inter,sans-serif" font-size="10.5" letter-spacing="1.2">LEBEN STATT TOD UND VERNICHTUNG</text>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <section id="projekte">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <h2 data-i18n="proj.title">Was wir tun</h2>
+        <p data-i18n="proj.lead">Drei Schwerpunkte, ein Ziel: Solidarität sichtbar machen und konkret helfen.</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card reveal">
+          <div class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 20l6-6M14 4l6 6-8 8H6v-6z"/></svg></div>
+          <h3 data-i18n="proj.1.t">Ausstellungen „Waffen zu Kunst“</h3>
+          <p data-i18n="proj.1.p">Ukrainische Künstler verwandeln Teile russischer Raketen, mit denen Isjum, Charkiw und Cherson beschossen wurden, in Werke des Friedens. Wir zeigen sie in Willich, im Landtag NRW und in Wassenberg.</p>
+        </article>
+        <article class="card reveal">
+          <div class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 7h11v10H3zM14 10h4l3 3v4h-7z"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg></div>
+          <h3 data-i18n="proj.2.t">Hilfstransporte</h3>
+          <p data-i18n="proj.2.p">Gemeinsam mit dem Deutsch-Lettischen Freundeskreis bringen wir Generatoren, Stromspeicher, Solarmodule und Werkzeug in die Region Charkiw – dezentrale Energie schützt die Zivilbevölkerung vor den Folgen der Angriffe.</p>
+        </article>
+        <article class="card reveal">
+          <div class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg></div>
+          <h3 data-i18n="proj.3.t">Kinder und Jugendliche</h3>
+          <p data-i18n="proj.3.p">Ausstellungen mit Bildern ukrainischer Kinder, das Jugend-Kunstprojekt „You are here“ und Begleitung geflüchteter Familien in Willich – 2024 ausgezeichnet mit dem JU-Star der Jungen Union Willich.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="aktion" class="alt">
+    <div class="wrap">
+      <div class="urgent reveal">
+        <div>
+          <span class="pill" data-i18n="act.pill">AKTUELLE AKTION</span>
+          <h2 data-i18n="act.title">Strom für Charkiw: Generatoren und Balkonkraftwerke gesucht</h2>
+          <p style="color:var(--muted)" data-i18n="act.lead">Großkraftwerke in der Ukraine stehen unter Beschuss. Kleine, dezentrale Energieeinheiten halten Krankenhäuser, Schulen und Haushalte am Laufen. Wir sammeln:</p>
+          <ul>
+            <li data-i18n="act.li1">Dieselgeneratoren und Notstromaggregate – gern ältere, robuste Geräte, Hauptsache funktionstüchtig</li>
+            <li data-i18n="act.li2">Stromspeicher, Powerstations, Solarmodule und Balkonkraftwerke</li>
+            <li data-i18n="act.li3">Elektrowerkzeuge und Akkugeräte</li>
+          </ul>
+          <p class="note" data-i18n="act.note">Die Geräte werden mit Partnern direkt in die Region Charkiw gebracht. Ein Feuerwehrfahrzeug aus Willich ist dort bereits im Einsatz.</p>
+        </div>
+        <div class="box">
+          <b data-i18n="act.where">Abgabe nach Terminabsprache</b>
+          <p style="margin:0 0 10px" data-i18n="act.addr">KUDL – Kulturzentrum des Deutsch-Lettischen Freundeskreises<br>Hauptstraße 81, 47877 Willich-Neersen</p>
+          <p style="margin:0 0 16px" class="note" data-i18n="act.call">Bitte vorher anrufen oder über das Kontaktformular einen Termin vereinbaren.</p>
+          <a class="btn btn-primary" href="#kontakt" data-i18n="act.btn">Termin vereinbaren</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="chronik">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <h2 data-i18n="tl.title">Chronik</h2>
+        <p data-i18n="tl.lead">Von Kiew über Düsseldorf bis Wassenberg – Stationen unserer Arbeit.</p>
+      </div>
+      <ol class="tl">
+        <li class="reveal"><time>23.04.2023 · Kyjiw</time><h3 data-i18n="tl.1.t">Erste Präsentation „Waffen zu Kunst“</h3><p data-i18n="tl.1.p">50 Werke einer Künstlergruppe aus Kalantschak werden in der Akademie des Diplomatischen Dienstes der Ukraine gezeigt; die Eröffnung hält Außenminister Dmytro Kuleba.</p></li>
+        <li class="reveal"><time>März 2024 · Willich</time><h3 data-i18n="tl.2.t">„Zwei Jahre Krieg – Blickwinkel: Kinder und Jugendliche“</h3><p data-i18n="tl.2.p">Ausstellung mit Bildern ukrainischer Kinder. Die Junge Union Willich zeichnet unseren Gründer Dr. Wolfgang Boochs mit dem JU-Star für seine Arbeit mit geflüchteten Kindern aus.</p></li>
+        <li class="reveal"><time>Februar 2025 · Landtag NRW</time><h3 data-i18n="tl.3.t">„Augen von Mariupol“</h3><p data-i18n="tl.3.p">Ausstellung nach dem Werk der ukrainischen Dichterin Anastasija Dmytruk im Landtag Nordrhein-Westfalen.</p></li>
+        <li class="reveal"><time>05.–06.04.2025 · Willich</time><h3 data-i18n="tl.4.t">„Waffen zu Kunst – Leben statt Tod und Vernichtung“</h3><p data-i18n="tl.4.p">Gründerzentrum Stahlwerk Becker, gemeinsam mit dem Kulturforum Willich e.V.: Fotoschau der Kiewer Werke und Arbeiten von Künstlern aus der Ukraine, Polen, Syrien und Deutschland, darunter Mariia Symonenko, Daniil Babych, Gregor Wosik, Waleed Ibrahim, Daniela Löh und Beate Krempe.</p></li>
+        <li class="reveal"><time>29.11.–28.12.2025 · Wassenberg</time><h3 data-i18n="tl.5.t">„Upcycling – Waffen zu Kunst“ im Bergfried</h3><p data-i18n="tl.5.p">Schirmherr Wilfried Oellers MdB; veranstaltet von Kunst, Kultur und Heimatpflege Wassenberg gGmbH in Anknüpfung an unsere Initiative.</p></li>
+        <li class="reveal"><time>April–Mai 2026 · Willich</time><h3 data-i18n="tl.6.t">Hilfsaktion „Strom für Charkiw“</h3><p data-i18n="tl.6.p">Gemeinsam mit dem Deutsch-Lettischen Freundeskreis: erste Generatoren aus Willich sind bereits in der Ukraine angekommen.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="spenden" class="alt">
+    <div class="wrap">
+      <div class="donate">
+        <div class="reveal">
+          <h2 data-i18n="don.title">Spenden</h2>
+          <p style="color:var(--muted)" data-i18n="don.lead">Jeder Euro fließt in Transporte, Ausstellungen und die Arbeit mit Kindern. Der Verein ist gemeinnützig; Spendenbescheinigungen stellen wir gern aus.</p>
+          <div class="iban">
+            <b data-i18n="don.acc">Spendenkonto Solidarität mit der Ukraine e.V.</b><br>
+            IBAN: DE__ ____ ____ ____ ____ __ <span class="note" data-i18n="don.ph">(wird vom Verein eingetragen)</span><br>
+            <span data-i18n="don.ref">Verwendungszweck: Ukrainehilfe</span>
+          </div>
+          <p class="note" style="margin-top:12px" data-i18n="don.alt">Bis zur Freischaltung des eigenen Kontos können Spenden über das Konto des Partnervereins „Christen in Not e.V.“, Stichwort „Ukrainehilfe“, erfolgen.</p>
+        </div>
+        <div class="card reveal">
+          <h3 data-i18n="don.h3">Weitere Möglichkeiten zu helfen</h3>
+          <ul style="color:var(--muted);padding-left:1.2em;margin:0">
+            <li data-i18n="don.l1">Sachspenden: Generatoren, Solarmodule, Werkzeug (siehe aktuelle Aktion)</li>
+            <li data-i18n="don.l2">Räume oder Transportkapazität für Ausstellungen und Hilfsgüter</li>
+            <li data-i18n="don.l3">Patenschaften für Ausstellungen und Kunstprojekte mit Kindern</li>
+            <li data-i18n="don.l4">Ehrenamtliche Mitarbeit: Übersetzen, Begleiten, Organisieren</li>
+          </ul>
+          <a class="btn btn-primary" href="#kontakt" style="margin-top:18px" data-i18n="don.btn">Ich möchte helfen</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="verein">
+    <div class="wrap">
+      <div class="founder">
+        <div class="portrait reveal">
+          <div><b>Dr. phil. Wolfgang Boochs</b><small data-i18n="f.role">Gründer · Rechtsanwalt und Steuerberater · Willich-Neersen</small></div>
+        </div>
+        <div class="reveal">
+          <h2 data-i18n="f.title">Über den Verein</h2>
+          <p data-i18n="f.p1">Solidarität mit der Ukraine e.V. wurde in Willich von Dr. phil. Wolfgang Boochs gegründet – Jurist, Ägyptologe, Ehrenprofessor der Staatlichen Steuerakademie in Irpin bei Kiew und seit Jahrzehnten in der Kulturarbeit und Flüchtlingshilfe am Niederrhein engagiert. Gemeinsam mit seiner Frau, der ukrainischen Opernsängerin Radmila Boochs, verbindet er Kunst, Musik und konkrete Hilfe.</p>
+          <blockquote class="quote" data-i18n="f.quote">„Es braucht engagierte Menschen, damit wir als Gesellschaft wieder mehr zusammenwachsen.“<br><small style="font-family:Inter;font-size:.85rem;color:var(--muted)">Junge Union Willich bei der Verleihung des JU-Stars 2024</small></blockquote>
+          <h3 data-i18n="f.partners">Unsere Partner</h3>
+          <div class="partners">
+            <span>Kulturforum Willich e.V.</span><span>Deutsch-Lettischer Freundeskreis Willich</span><span>Christen in Not e.V.</span><span>Stadt Wassenberg</span><span>Gründerzentrum Stahlwerk Becker</span><span>Kunstakademie Düsseldorf – Künstlerkreis</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="kontakt" class="alt">
+    <div class="wrap">
+      <div class="grid grid-2">
+        <div class="reveal">
+          <h2 data-i18n="c.title">Kontakt</h2>
+          <p style="color:var(--muted)" data-i18n="c.lead">Sie möchten spenden, ein Gerät abgeben, eine Ausstellung zeigen oder mitarbeiten? Schreiben Sie uns – wir antworten auf Deutsch und Ukrainisch.</p>
+          <p><b>Solidarität mit der Ukraine e.V.</b><br>Pappelallee 15 · 47877 Willich-Neersen<br><span data-i18n="c.mail">E-Mail:</span> <a href="mailto:info@example.org">info@[domain].de</a><br><span data-i18n="c.tel">Telefon:</span> 02156 5156</p>
+          <p class="note" data-i18n="c.note">Kontaktdaten werden vor Veröffentlichung mit dem Verein abgestimmt.</p>
+        </div>
+        <form class="card reveal" action="mailto:info@example.org" method="post" enctype="text/plain">
+          <div><label for="n" data-i18n="c.f.name">Name</label><input id="n" name="Name" required></div>
+          <div><label for="e" data-i18n="c.f.mail">E-Mail oder Telefon</label><input id="e" name="Kontakt" required></div>
+          <div><label for="t" data-i18n="c.f.topic">Anliegen</label>
+            <select id="t" name="Anliegen">
+              <option data-i18n="c.f.o1">Geldspende / Spendenbescheinigung</option>
+              <option data-i18n="c.f.o2">Sachspende abgeben (Generator, Solar, Werkzeug)</option>
+              <option data-i18n="c.f.o3">Ausstellung anfragen</option>
+              <option data-i18n="c.f.o4">Ehrenamtlich mitarbeiten</option>
+              <option data-i18n="c.f.o5">Sonstiges</option>
+            </select></div>
+          <div><label for="m" data-i18n="c.f.msg">Nachricht</label><textarea id="m" name="Nachricht"></textarea></div>
+          <button class="btn btn-primary" type="submit" data-i18n="c.f.send">Absenden</button>
+          <p class="note" data-i18n="c.f.ds">Mit dem Absenden stimmen Sie der Verarbeitung Ihrer Angaben zur Bearbeitung der Anfrage zu (Datenschutzerklärung folgt).</p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>© 2026 Solidarität mit der Ukraine e.V., Willich · <a href="#" data-i18n="foot.imp">Impressum</a> · <a href="#" data-i18n="foot.ds">Datenschutz</a></div>
+    <div data-i18n="foot.made">Entwurf erstellt von <a href="https://d-bridge.eu">D-Bridge e.V.</a> · info@d-bridge.eu · +49 176 84918760</div>
+  </div>
+</footer>
+
+<script>
+const T = {
+ uk: {
+  "draft":"ЧЕРНЕТКА · Демо-версія сайту об’єднання, створена D-Bridge e.V. · Усі дані узгоджуються з об’єднанням перед публікацією",
+  "nav.projects":"Проєкти","nav.action":"Поточна акція","nav.timeline":"Хроніка","nav.about":"Про нас","nav.contact":"Контакт","nav.donate":"Пожертвувати",
+  "hero.kicker":"Вілліх · район Фірзен · з 2022 року",
+  "hero.title":"Мистецтво проти війни. Допомога, що доходить.",
+  "hero.lead":"Ми привозимо виставки українських митців у Північний Рейн-Вестфалію, організовуємо гуманітарні транспорти в Україну та підтримуємо дітей і підлітків-біженців у Вілліху.",
+  "hero.cta1":"Пожертвувати","hero.cta2":"Віддати генератор",
+  "stat.1":"творів з уламків ракет","stat.2":"виставки 2023–2025","stat.3":"партнерів у Вілліху та NRW",
+  "proj.title":"Що ми робимо","proj.lead":"Три напрями, одна мета: зробити солідарність видимою і допомагати конкретно.",
+  "proj.1.t":"Виставки «Зброя в мистецтво»","proj.1.p":"Українські митці перетворюють уламки російських ракет, якими обстрілювали Ізюм, Харків і Херсон, на твори миру. Ми показуємо їх у Вілліху, в Ландтазі NRW та у Вассенберзі.",
+  "proj.2.t":"Гуманітарні транспорти","proj.2.p":"Разом з Німецько-латвійським товариством дружби ми доставляємо генератори, накопичувачі енергії, сонячні панелі та інструменти в Харківську область – децентралізована енергія захищає цивільних від наслідків обстрілів.",
+  "proj.3.t":"Діти та молодь","proj.3.p":"Виставки малюнків українських дітей, молодіжний мистецький проєкт «You are here» і супровід родин біженців у Вілліху – у 2024 році відзначено премією JU-Star Молодого союзу Вілліха.",
+  "act.pill":"ПОТОЧНА АКЦІЯ","act.title":"Світло для Харкова: шукаємо генератори та балконні сонячні станції",
+  "act.lead":"Великі електростанції України під обстрілами. Малі децентралізовані джерела енергії тримають лікарні, школи й домівки на ходу. Ми збираємо:",
+  "act.li1":"Дизельні генератори та аварійні агрегати – можна старі, надійні, головне робочі","act.li2":"Накопичувачі, powerstation, сонячні модулі та балконні електростанції","act.li3":"Електро- та акумуляторні інструменти",
+  "act.note":"Обладнання з партнерами доставляється безпосередньо в Харківську область. Пожежний автомобіль з Вілліха вже працює там.",
+  "act.where":"Приймання за попередньою домовленістю","act.addr":"KUDL – культурний центр Німецько-латвійського товариства дружби<br>Hauptstraße 81, 47877 Willich-Neersen",
+  "act.call":"Будь ласка, зателефонуйте заздалегідь або домовтеся про час через форму.","act.btn":"Домовитися про час",
+  "tl.title":"Хроніка","tl.lead":"Від Києва через Дюссельдорф до Вассенберга – етапи нашої роботи.",
+  "tl.1.t":"Перша презентація «Зброя в мистецтво»","tl.1.p":"50 творів групи митців з Каланчака показано в Академії дипломатичної служби України; виставку відкрив міністр закордонних справ Дмитро Кулеба.",
+  "tl.2.t":"«Два роки війни – погляд: діти та молодь»","tl.2.p":"Виставка малюнків українських дітей. Молодий союз Вілліха нагороджує нашого засновника д-ра Вольфганга Бокса премією JU-Star за роботу з дітьми-біженцями.",
+  "tl.3.t":"«Очі Маріуполя»","tl.3.p":"Виставка за твором української поетеси Анастасії Дмитрук у Ландтазі Північного Рейну-Вестфалії.",
+  "tl.4.t":"«Зброя в мистецтво – життя замість смерті й руйнування»","tl.4.p":"Gründerzentrum Stahlwerk Becker, спільно з Kulturforum Willich e.V.: фотовиставка київських робіт та твори митців з України, Польщі, Сирії й Німеччини, серед них Марія Симоненко, Даниїл Бабич, Грегор Восік, Валід Ібрагім, Даніела Льо та Беате Кремпе.",
+  "tl.5.t":"«Upcycling – Зброя в мистецтво» у Бергфріді","tl.5.p":"Патрон – депутат Бундестагу Вільфрід Еллерс; організатор Kunst, Kultur und Heimatpflege Wassenberg gGmbH у продовження нашої ініціативи.",
+  "tl.6.t":"Акція «Світло для Харкова»","tl.6.p":"Разом з Німецько-латвійським товариством дружби: перші генератори з Вілліха вже прибули в Україну.",
+  "don.title":"Пожертви","don.lead":"Кожен євро йде на транспорти, виставки та роботу з дітьми. Об’єднання є неприбутковим; довідки для податкової видаємо охоче.",
+  "don.acc":"Рахунок для пожертв Solidarität mit der Ukraine e.V.","don.ph":"(буде внесено об’єднанням)","don.ref":"Призначення: Ukrainehilfe",
+  "don.alt":"До відкриття власного рахунку пожертви можна робити через рахунок партнерського об’єднання «Christen in Not e.V.» з позначкою «Ukrainehilfe».",
+  "don.h3":"Інші способи допомогти","don.l1":"Речові пожертви: генератори, сонячні модулі, інструмент (див. поточну акцію)","don.l2":"Приміщення або транспорт для виставок і гуманітарних вантажів","don.l3":"Патронат над виставками та мистецькими проєктами з дітьми","don.l4":"Волонтерство: переклад, супровід, організація","don.btn":"Хочу допомогти",
+  "f.role":"Засновник · адвокат і податковий консультант · Вілліх-Неерзен","f.title":"Про об’єднання",
+  "f.p1":"Solidarität mit der Ukraine e.V. заснував у Вілліху д-р Вольфганг Бокс – юрист, єгиптолог, почесний професор Державної податкової академії в Ірпені та багаторічний учасник культурної роботи і допомоги біженцям на Нижньому Рейні. Разом із дружиною, українською оперною співачкою Радмілою Бокс, він поєднує мистецтво, музику та конкретну допомогу.",
+  "f.quote":"«Потрібні небайдужі люди, щоб ми як суспільство знову зростали разом.»<br><small style=\"font-family:Inter;font-size:.85rem;color:var(--muted)\">Молодий союз Вілліха під час вручення JU-Star 2024</small>",
+  "f.partners":"Наші партнери",
+  "c.title":"Контакт","c.lead":"Хочете пожертвувати, віддати обладнання, показати виставку чи долучитися? Напишіть нам – відповідаємо німецькою та українською.",
+  "c.mail":"E-Mail:","c.tel":"Телефон:","c.note":"Контактні дані узгоджуються з об’єднанням перед публікацією.",
+  "c.f.name":"Ім’я","c.f.mail":"E-Mail або телефон","c.f.topic":"Тема","c.f.o1":"Грошова пожертва / довідка","c.f.o2":"Віддати обладнання (генератор, сонячна панель, інструмент)","c.f.o3":"Запит на виставку","c.f.o4":"Волонтерство","c.f.o5":"Інше","c.f.msg":"Повідомлення","c.f.send":"Надіслати",
+  "c.f.ds":"Надсилаючи форму, ви погоджуєтеся на обробку даних для відповіді на запит (політика конфіденційності буде додана).",
+  "foot.imp":"Імпресум","foot.ds":"Захист даних","foot.made":"Чернетку створено <a href=\"https://d-bridge.eu\">D-Bridge e.V.</a> · info@d-bridge.eu · +49 176 84918760"
+ }
+};
+const DE = {};
+document.querySelectorAll('[data-i18n]').forEach(el=>{DE[el.dataset.i18n]=el.innerHTML;});
+function setLang(l){
+  document.documentElement.lang = l==='uk'?'uk':'de';
+  document.querySelectorAll('[data-i18n]').forEach(el=>{
+    const k=el.dataset.i18n; const v = l==='uk' ? (T.uk[k] ?? DE[k]) : DE[k];
+    if(v!==undefined) el.innerHTML=v;
+  });
+  document.querySelectorAll('.lang button').forEach(b=>b.setAttribute('aria-pressed', String(b.dataset.lang===l)));
+  try{localStorage.setItem('smu-lang',l);}catch(e){}
+}
+document.querySelectorAll('.lang button').forEach(b=>b.addEventListener('click',()=>setLang(b.dataset.lang)));
+try{const s=localStorage.getItem('smu-lang'); if(s==='uk') setLang('uk');}catch(e){}
+</script>
+<script type="module">
+  try{
+    const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const { animate, inView, stagger } = await import("https://cdn.jsdelivr.net/npm/motion@12.23.12/+esm");
+    if(!reduce){
+      const els=[...document.querySelectorAll('.reveal')];
+      els.forEach(el=>{ el.style.opacity='0'; el.style.transform='translateY(18px)'; });
+      inView('.reveal', (el)=>{ el.dataset.shown='1'; animate(el, {opacity:[0,1], y:[18,0]}, {duration:.6, easing:[.22,1,.36,1]}); }, {margin:'0px 0px -5% 0px'});
+      // safety net: never leave content hidden
+      setTimeout(()=>els.forEach(el=>{ if(!el.dataset.shown){ el.style.opacity='1'; el.style.transform='none'; } }), 2500);
+      animate('#dove', {y:[6,-6]}, {duration:2.6, repeat:Infinity, repeatType:'mirror', easing:'ease-in-out'});
+      animate('#petals line', {opacity:[.4,1]}, {duration:1.4, delay:stagger(.15), repeat:Infinity, repeatType:'mirror'});
+    }
+  }catch(e){ /* Motion nicht geladen: Inhalt bleibt sichtbar */ }
+</script>
+</body>
+</html>
