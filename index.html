@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Solidarität mit der Ukraine e.V. – Willich</title>
-<meta name="description" content="Solidarität mit der Ukraine e.V. (Willich): Kunst gegen den Krieg, Hilfstransporte, Projekte für geflüchtete Kinder. Spenden und mithelfen.">
+<title>Solidarität mit der Ukraine e.V. – Nordrhein-Westfalen</title>
+<meta name="description" content="Solidarität mit der Ukraine e.V. (Sitz Willich, aktiv in ganz Nordrhein-Westfalen): Kunst gegen den Krieg, Hilfstransporte, Projekte für geflüchtete Kinder. Spenden und mithelfen.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -40,7 +40,8 @@
   header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
   nav{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 0}
   .brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font-weight:600}
-  .brand .flag{width:28px;height:20px;border-radius:4px;background:linear-gradient(var(--blue) 50%,var(--yellow) 50%);box-shadow:0 1px 3px rgba(0,0,0,.2)}
+  .logo-mini{display:inline-flex;line-height:0}
+  .logo-mini svg{display:block}
   .brand span{font-family:"Source Serif 4",serif;font-size:1.05rem}
   .links{display:none;gap:22px}
   .links a{color:var(--muted);text-decoration:none;font-weight:500;font-size:.95rem}
@@ -63,7 +64,8 @@
   .kicker::before{content:"";width:28px;height:3px;background:var(--yellow);border-radius:2px}
   .lead{font-size:1.2rem;color:var(--muted);max-width:56ch}
   .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
-  .art{position:relative;aspect-ratio:1/1;max-width:440px;margin:0 auto;width:100%}
+  .art{position:relative;max-width:420px;margin:0 auto;width:100%;filter:drop-shadow(0 18px 30px rgba(0,63,135,.18))}
+  .art svg{display:block;width:100%;height:auto}
   .art svg{width:100%;height:100%}
   .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:40px}
   .stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;text-align:center}
@@ -127,7 +129,7 @@
 <header>
   <div class="wrap">
     <nav>
-      <a class="brand" href="#top"><i class="flag" aria-hidden="true"></i><span>Solidarität mit der Ukraine e.V.</span></a>
+      <a class="brand" href="#top"><span class="logo-mini" aria-hidden="true"><svg viewBox="0 0 200 180" width="40" height="36" role="img" aria-label="Solidarität mit der Ukraine e.V."><defs><clipPath id="h-heart"><path d="M100 170C55 135 8 105 8 60C8 28 32 8 60 8C78 8 92 18 100 32C108 18 122 8 140 8C168 8 192 28 192 60C192 105 145 135 100 170Z"/></clipPath><filter id="h-brush" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.035 0.6" numOctaves="2" seed="7" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="9" xChannelSelector="R" yChannelSelector="G"/></filter></defs><g filter="url(#h-brush)"><g clip-path="url(#h-heart)"><polygon points="0,0 200,0 200,66 0,122" fill="#0057b8"/><polygon points="0,122 200,66 200,180 0,180" fill="#ffd500"/></g></g><g id="h-dove"><path fill="#fff" d="M30 118L58 104C70 98 82 96 92 96C88 84 80 72 66 60C86 64 104 76 114 92C122 88 132 86 140 88C146 86 152 88 154 92L165 95L154 99C150 108 140 116 126 120C110 126 92 126 78 122L52 132Z"/><circle cx="147" cy="92" r="1.8" fill="#13213a"/></g></svg></span><span>Solidarität mit der Ukraine e.V.</span></a>
       <div class="links">
         <a href="#projekte" data-i18n="nav.projects">Projekte</a>
         <a href="#aktion" data-i18n="nav.action">Aktuelle Aktion</a>
@@ -150,9 +152,9 @@
   <section class="hero">
     <div class="wrap">
       <div>
-        <div class="kicker" data-i18n="hero.kicker">Willich · Kreis Viersen · seit 2022</div>
+        <div class="kicker" data-i18n="hero.kicker">Sitz in Willich · aktiv in ganz Nordrhein-Westfalen</div>
         <h1 data-i18n="hero.title">Kunst gegen den Krieg. Hilfe, die ankommt.</h1>
-        <p class="lead" data-i18n="hero.lead">Wir bringen Ausstellungen ukrainischer Künstler nach Nordrhein-Westfalen, organisieren Hilfstransporte in die Ukraine und begleiten geflüchtete Kinder und Jugendliche in Willich.</p>
+        <p class="lead" data-i18n="hero.lead">Wir bringen Ausstellungen ukrainischer Künstler nach Nordrhein-Westfalen, organisieren Hilfstransporte in die Ukraine und begleiten geflüchtete Kinder und Jugendliche – in ganz Nordrhein-Westfalen.</p>
         <div class="cta">
           <a class="btn btn-primary" href="#spenden" data-i18n="hero.cta1">Jetzt spenden</a>
           <a class="btn btn-ghost" href="#aktion" data-i18n="hero.cta2">Generator abgeben</a>
@@ -160,28 +162,10 @@
         <div class="stats">
           <div class="stat"><b>50</b><small data-i18n="stat.1">Kunstwerke aus Raketenteilen</small></div>
           <div class="stat"><b>4</b><small data-i18n="stat.2">Ausstellungen 2023–2025</small></div>
-          <div class="stat"><b>12</b><small data-i18n="stat.3">Partner in Willich und NRW</small></div>
+          <div class="stat"><b>12</b><small data-i18n="stat.3">Partner in ganz NRW</small></div>
         </div>
       </div>
-      <div class="art" aria-hidden="true">
-        <svg viewBox="0 0 400 400" fill="none">
-          <defs>
-            <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0057b8"/><stop offset="1" stop-color="#003f87"/></linearGradient>
-          </defs>
-          <circle cx="200" cy="200" r="190" fill="url(#g1)"/>
-          <path id="sun" d="M120 240 a80 80 0 0 1 160 0 Z" fill="#ffd500"/>
-          <g id="dove" fill="#fff">
-            <path d="M150 215c20-30 60-45 95-40-10 8-18 20-20 32 20-6 42-2 58 12-24 2-44 14-56 32-14 20-40 28-64 20 14-8 24-22 26-38-16 4-30 0-39-18z"/>
-          </g>
-          <g id="petals" stroke="#ffd500" stroke-width="3" stroke-linecap="round" opacity=".9">
-            <line x1="200" y1="60" x2="200" y2="30"/><line x1="290" y1="95" x2="310" y2="75"/><line x1="110" y1="95" x2="90" y2="75"/>
-            <line x1="330" y1="180" x2="360" y2="180"/><line x1="70" y1="180" x2="40" y2="180"/>
-          </g>
-          <rect x="60" y="250" width="280" height="6" fill="#ffd500" rx="3"/>
-          <text x="200" y="300" text-anchor="middle" fill="#fff" font-family="Source Serif 4,Georgia,serif" font-size="22" font-weight="600">Waffen zu Kunst</text>
-          <text x="200" y="326" text-anchor="middle" fill="#ffd500" font-family="Inter,sans-serif" font-size="10.5" letter-spacing="1.2">LEBEN STATT TOD UND VERNICHTUNG</text>
-        </svg>
-      </div>
+      <div class="art"><svg viewBox="0 0 200 180" width="100%" role="img" aria-label="Solidarität mit der Ukraine e.V."><defs><clipPath id="hero-heart"><path d="M100 170C55 135 8 105 8 60C8 28 32 8 60 8C78 8 92 18 100 32C108 18 122 8 140 8C168 8 192 28 192 60C192 105 145 135 100 170Z"/></clipPath><filter id="hero-brush" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.035 0.6" numOctaves="2" seed="7" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="9" xChannelSelector="R" yChannelSelector="G"/></filter></defs><g filter="url(#hero-brush)"><g clip-path="url(#hero-heart)"><polygon points="0,0 200,0 200,66 0,122" fill="#0057b8"/><polygon points="0,122 200,66 200,180 0,180" fill="#ffd500"/></g></g><g id="hero-dove"><path fill="#fff" d="M30 118L58 104C70 98 82 96 92 96C88 84 80 72 66 60C86 64 104 76 114 92C122 88 132 86 140 88C146 86 152 88 154 92L165 95L154 99C150 108 140 116 126 120C110 126 92 126 78 122L52 132Z"/><circle cx="147" cy="92" r="1.8" fill="#13213a"/></g></svg></div>
     </div>
   </section>
 
@@ -205,7 +189,7 @@
         <article class="card reveal">
           <div class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg></div>
           <h3 data-i18n="proj.3.t">Kinder und Jugendliche</h3>
-          <p data-i18n="proj.3.p">Ausstellungen mit Bildern ukrainischer Kinder, das Jugend-Kunstprojekt „You are here“ und Begleitung geflüchteter Familien in Willich – 2024 ausgezeichnet mit dem JU-Star der Jungen Union Willich.</p>
+          <p data-i18n="proj.3.p">Ausstellungen mit Bildern ukrainischer Kinder, das Jugend-Kunstprojekt „You are here“ und Begleitung geflüchteter Familien in NRW – 2024 ausgezeichnet mit dem JU-Star der Jungen Union Willich.</p>
         </article>
       </div>
     </div>
@@ -329,7 +313,7 @@
 
 <footer>
   <div class="wrap">
-    <div>© 2026 Solidarität mit der Ukraine e.V., Willich · <a href="#" data-i18n="foot.imp">Impressum</a> · <a href="#" data-i18n="foot.ds">Datenschutz</a></div>
+    <div>© 2026 Solidarität mit der Ukraine e.V. · Sitz Willich · aktiv in ganz NRW · <a href="#" data-i18n="foot.imp">Impressum</a> · <a href="#" data-i18n="foot.ds">Datenschutz</a></div>
     <div data-i18n="foot.made">Entwurf erstellt von <a href="https://d-bridge.eu">D-Bridge e.V.</a> · info@d-bridge.eu · +49 176 84918760</div>
   </div>
 </footer>
@@ -339,15 +323,15 @@ const T = {
  uk: {
   "draft":"ЧЕРНЕТКА · Демо-версія сайту об’єднання, створена D-Bridge e.V. · Усі дані узгоджуються з об’єднанням перед публікацією",
   "nav.projects":"Проєкти","nav.action":"Поточна акція","nav.timeline":"Хроніка","nav.about":"Про нас","nav.contact":"Контакт","nav.donate":"Пожертвувати",
-  "hero.kicker":"Вілліх · район Фірзен · з 2022 року",
+  "hero.kicker":"Осідок у Вілліху · діємо по всій Північній Рейн-Вестфалії",
   "hero.title":"Мистецтво проти війни. Допомога, що доходить.",
-  "hero.lead":"Ми привозимо виставки українських митців у Північний Рейн-Вестфалію, організовуємо гуманітарні транспорти в Україну та підтримуємо дітей і підлітків-біженців у Вілліху.",
+  "hero.lead":"Ми привозимо виставки українських митців у Північний Рейн-Вестфалію, організовуємо гуманітарні транспорти в Україну та підтримуємо дітей і підлітків-біженців – по всій Північній Рейн-Вестфалії.",
   "hero.cta1":"Пожертвувати","hero.cta2":"Віддати генератор",
-  "stat.1":"творів з уламків ракет","stat.2":"виставки 2023–2025","stat.3":"партнерів у Вілліху та NRW",
+  "stat.1":"творів з уламків ракет","stat.2":"виставки 2023–2025","stat.3":"партнерів по всій NRW",
   "proj.title":"Що ми робимо","proj.lead":"Три напрями, одна мета: зробити солідарність видимою і допомагати конкретно.",
   "proj.1.t":"Виставки «Зброя в мистецтво»","proj.1.p":"Українські митці перетворюють уламки російських ракет, якими обстрілювали Ізюм, Харків і Херсон, на твори миру. Ми показуємо їх у Вілліху, в Ландтазі NRW та у Вассенберзі.",
   "proj.2.t":"Гуманітарні транспорти","proj.2.p":"Разом з Німецько-латвійським товариством дружби ми доставляємо генератори, накопичувачі енергії, сонячні панелі та інструменти в Харківську область – децентралізована енергія захищає цивільних від наслідків обстрілів.",
-  "proj.3.t":"Діти та молодь","proj.3.p":"Виставки малюнків українських дітей, молодіжний мистецький проєкт «You are here» і супровід родин біженців у Вілліху – у 2024 році відзначено премією JU-Star Молодого союзу Вілліха.",
+  "proj.3.t":"Діти та молодь","proj.3.p":"Виставки малюнків українських дітей, молодіжний мистецький проєкт «You are here» і супровід родин біженців у NRW – у 2024 році відзначено премією JU-Star Молодого союзу Вілліха.",
   "act.pill":"ПОТОЧНА АКЦІЯ","act.title":"Світло для Харкова: шукаємо генератори та балконні сонячні станції",
   "act.lead":"Великі електростанції України під обстрілами. Малі децентралізовані джерела енергії тримають лікарні, школи й домівки на ходу. Ми збираємо:",
   "act.li1":"Дизельні генератори та аварійні агрегати – можна старі, надійні, головне робочі","act.li2":"Накопичувачі, powerstation, сонячні модулі та балконні електростанції","act.li3":"Електро- та акумуляторні інструменти",
@@ -400,8 +384,7 @@ try{const s=localStorage.getItem('smu-lang'); if(s==='uk') setLang('uk');}catch(
       inView('.reveal', (el)=>{ el.dataset.shown='1'; animate(el, {opacity:[0,1], y:[18,0]}, {duration:.6, easing:[.22,1,.36,1]}); }, {margin:'0px 0px -5% 0px'});
       // safety net: never leave content hidden
       setTimeout(()=>els.forEach(el=>{ if(!el.dataset.shown){ el.style.opacity='1'; el.style.transform='none'; } }), 2500);
-      animate('#dove', {y:[6,-6]}, {duration:2.6, repeat:Infinity, repeatType:'mirror', easing:'ease-in-out'});
-      animate('#petals line', {opacity:[.4,1]}, {duration:1.4, delay:stagger(.15), repeat:Infinity, repeatType:'mirror'});
+      animate('#hero-dove', {y:[4,-4]}, {duration:2.6, repeat:Infinity, repeatType:'mirror', easing:'ease-in-out'});
     }
   }catch(e){ /* Motion nicht geladen: Inhalt bleibt sichtbar */ }
 </script>
