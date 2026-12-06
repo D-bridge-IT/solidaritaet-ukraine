@@ -68,7 +68,7 @@
   .art{position:relative;max-width:420px;margin:0 auto;width:100%;filter:drop-shadow(0 18px 30px rgba(0,63,135,.18))}
   .art img{display:block;width:100%;height:auto}
   .art svg{width:100%;height:100%}
-  .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:40px}
+  .stats{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:40px}
   .stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;text-align:center}
   .stat b{display:block;font-family:"Source Serif 4",serif;font-size:1.8rem;color:var(--blue)}
   .stat small{color:var(--muted);font-size:.8rem}
@@ -111,8 +111,6 @@
   .portrait b{font-family:"Source Serif 4",serif;font-size:1.5rem;display:block}
   .portrait small{opacity:.85;font-size:.85rem}
   .quote{font-family:"Source Serif 4",serif;font-size:1.35rem;border-left:4px solid var(--yellow);padding-left:18px;margin:18px 0}
-  .partners{display:flex;flex-wrap:wrap;gap:12px}
-  .partners span{border:1px solid var(--line);border-radius:999px;padding:8px 16px;font-size:.9rem;color:var(--muted);background:var(--card)}
   /* contact */
   form{display:grid;gap:14px}
   label{font-size:.9rem;font-weight:600}
@@ -163,7 +161,6 @@
         <div class="stats">
           <div class="stat"><b>50</b><small data-i18n="stat.1">Kunstwerke aus Raketenteilen</small></div>
           <div class="stat"><b>4</b><small data-i18n="stat.2">Ausstellungen 2023–2025</small></div>
-          <div class="stat"><b>12</b><small data-i18n="stat.3">Partner in ganz NRW</small></div>
         </div>
       </div>
       <div class="art"><img id="hero-logo" src="logo-640.webp" alt="Logo Solidarität mit der Ukraine e.V.: Herz in Blau und Gelb mit weißer Friedenstaube" width="640" height="535"></div>
@@ -274,10 +271,7 @@
           <h2 data-i18n="f.title">Über den Verein</h2>
           <p data-i18n="f.p1">Solidarität mit der Ukraine e.V. wurde in Willich von Dr. phil. Wolfgang Boochs gegründet – Jurist, Ägyptologe, Ehrenprofessor der Staatlichen Steuerakademie in Irpin bei Kiew und seit Jahrzehnten in der Kulturarbeit und Flüchtlingshilfe am Niederrhein engagiert. Gemeinsam mit seiner Frau, der ukrainischen Opernsängerin Radmila Boochs, verbindet er Kunst, Musik und konkrete Hilfe.</p>
           <blockquote class="quote" data-i18n="f.quote">„Es braucht engagierte Menschen, damit wir als Gesellschaft wieder mehr zusammenwachsen.“<br><small style="font-family:Inter;font-size:.85rem;color:var(--muted)">Junge Union Willich bei der Verleihung des JU-Stars 2024</small></blockquote>
-          <h3 data-i18n="f.partners">Unsere Partner</h3>
-          <div class="partners">
-            <span>Kulturforum Willich e.V.</span><span>Deutsch-Lettischer Freundeskreis Willich</span><span>Christen in Not e.V.</span><span>Stadt Wassenberg</span><span>Gründerzentrum Stahlwerk Becker</span><span>Kunstakademie Düsseldorf – Künstlerkreis</span>
-          </div>
+
         </div>
       </div>
     </div>
@@ -328,7 +322,7 @@ const T = {
   "hero.title":"Мистецтво проти війни. Допомога, що доходить.",
   "hero.lead":"Ми привозимо виставки українських митців у Північний Рейн-Вестфалію, організовуємо гуманітарні транспорти в Україну та підтримуємо дітей і підлітків-біженців – по всій Північній Рейн-Вестфалії.",
   "hero.cta1":"Пожертвувати","hero.cta2":"Віддати генератор",
-  "stat.1":"творів з уламків ракет","stat.2":"виставки 2023–2025","stat.3":"партнерів по всій NRW",
+  "stat.1":"творів з уламків ракет","stat.2":"виставки 2023–2025",
   "proj.title":"Що ми робимо","proj.lead":"Три напрями, одна мета: зробити солідарність видимою і допомагати конкретно.",
   "proj.1.t":"Виставки «Зброя в мистецтво»","proj.1.p":"Українські митці перетворюють уламки російських ракет, якими обстрілювали Ізюм, Харків і Херсон, на твори миру. Ми показуємо їх у Вілліху, в Ландтазі NRW та у Вассенберзі.",
   "proj.2.t":"Гуманітарні транспорти","proj.2.p":"Разом з Німецько-латвійським товариством дружби ми доставляємо генератори, накопичувачі енергії, сонячні панелі та інструменти в Харківську область – децентралізована енергія захищає цивільних від наслідків обстрілів.",
@@ -353,7 +347,6 @@ const T = {
   "f.role":"Засновник · адвокат і податковий консультант · Вілліх-Неерзен","f.title":"Про об’єднання",
   "f.p1":"Solidarität mit der Ukraine e.V. заснував у Вілліху д-р Вольфганг Бокс – юрист, єгиптолог, почесний професор Державної податкової академії в Ірпені та багаторічний учасник культурної роботи і допомоги біженцям на Нижньому Рейні. Разом із дружиною, українською оперною співачкою Радмілою Бокс, він поєднує мистецтво, музику та конкретну допомогу.",
   "f.quote":"«Потрібні небайдужі люди, щоб ми як суспільство знову зростали разом.»<br><small style=\"font-family:Inter;font-size:.85rem;color:var(--muted)\">Молодий союз Вілліха під час вручення JU-Star 2024</small>",
-  "f.partners":"Наші партнери",
   "c.title":"Контакт","c.lead":"Хочете пожертвувати, віддати обладнання, показати виставку чи долучитися? Напишіть нам – відповідаємо німецькою та українською.",
   "c.mail":"E-Mail:","c.tel":"Телефон:","c.note":"Запити надходять безпосередньо засновнику об’єднання д-ру Вольфгангу Боксу.",
   "c.f.name":"Ім’я","c.f.mail":"E-Mail або телефон","c.f.topic":"Тема","c.f.o1":"Грошова пожертва / довідка","c.f.o2":"Віддати обладнання (генератор, сонячна панель, інструмент)","c.f.o3":"Запит на виставку","c.f.o4":"Волонтерство","c.f.o5":"Інше","c.f.msg":"Повідомлення","c.f.send":"Надіслати",
