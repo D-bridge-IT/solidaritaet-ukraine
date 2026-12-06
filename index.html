@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="de">
 <head>
+<link rel="icon" type="image/webp" href="logo-96.webp">
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Solidarität mit der Ukraine e.V. – Nordrhein-Westfalen</title>
@@ -41,7 +42,7 @@
   nav{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 0}
   .brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font-weight:600}
   .logo-mini{display:inline-flex;line-height:0}
-  .logo-mini svg{display:block}
+  .logo-mini img{display:block;height:36px;width:auto}
   .brand span{font-family:"Source Serif 4",serif;font-size:1.05rem}
   .links{display:none;gap:22px}
   .links a{color:var(--muted);text-decoration:none;font-weight:500;font-size:.95rem}
@@ -65,7 +66,7 @@
   .lead{font-size:1.2rem;color:var(--muted);max-width:56ch}
   .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
   .art{position:relative;max-width:420px;margin:0 auto;width:100%;filter:drop-shadow(0 18px 30px rgba(0,63,135,.18))}
-  .art svg{display:block;width:100%;height:auto}
+  .art img{display:block;width:100%;height:auto}
   .art svg{width:100%;height:100%}
   .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:40px}
   .stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;text-align:center}
@@ -129,7 +130,7 @@
 <header>
   <div class="wrap">
     <nav>
-      <a class="brand" href="#top"><span class="logo-mini" aria-hidden="true"><svg viewBox="0 0 200 180" width="40" height="36" role="img" aria-label="Solidarität mit der Ukraine e.V."><defs><clipPath id="h-heart"><path d="M100 170C55 135 8 105 8 60C8 28 32 8 60 8C78 8 92 18 100 32C108 18 122 8 140 8C168 8 192 28 192 60C192 105 145 135 100 170Z"/></clipPath><filter id="h-brush" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.035 0.6" numOctaves="2" seed="7" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="9" xChannelSelector="R" yChannelSelector="G"/></filter></defs><g filter="url(#h-brush)"><g clip-path="url(#h-heart)"><polygon points="0,0 200,0 200,66 0,122" fill="#0057b8"/><polygon points="0,122 200,66 200,180 0,180" fill="#ffd500"/></g></g><g id="h-dove"><path fill="#fff" d="M30 118L58 104C70 98 82 96 92 96C88 84 80 72 66 60C86 64 104 76 114 92C122 88 132 86 140 88C146 86 152 88 154 92L165 95L154 99C150 108 140 116 126 120C110 126 92 126 78 122L52 132Z"/><circle cx="147" cy="92" r="1.8" fill="#13213a"/></g></svg></span><span>Solidarität mit der Ukraine e.V.</span></a>
+      <a class="brand" href="#top"><span class="logo-mini" aria-hidden="true"><img src="logo-96.webp" alt="" width="44" height="37"></span><span>Solidarität mit der Ukraine e.V.</span></a>
       <div class="links">
         <a href="#projekte" data-i18n="nav.projects">Projekte</a>
         <a href="#aktion" data-i18n="nav.action">Aktuelle Aktion</a>
@@ -165,7 +166,7 @@
           <div class="stat"><b>12</b><small data-i18n="stat.3">Partner in ganz NRW</small></div>
         </div>
       </div>
-      <div class="art"><svg viewBox="0 0 200 180" width="100%" role="img" aria-label="Solidarität mit der Ukraine e.V."><defs><clipPath id="hero-heart"><path d="M100 170C55 135 8 105 8 60C8 28 32 8 60 8C78 8 92 18 100 32C108 18 122 8 140 8C168 8 192 28 192 60C192 105 145 135 100 170Z"/></clipPath><filter id="hero-brush" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.035 0.6" numOctaves="2" seed="7" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="9" xChannelSelector="R" yChannelSelector="G"/></filter></defs><g filter="url(#hero-brush)"><g clip-path="url(#hero-heart)"><polygon points="0,0 200,0 200,66 0,122" fill="#0057b8"/><polygon points="0,122 200,66 200,180 0,180" fill="#ffd500"/></g></g><g id="hero-dove"><path fill="#fff" d="M30 118L58 104C70 98 82 96 92 96C88 84 80 72 66 60C86 64 104 76 114 92C122 88 132 86 140 88C146 86 152 88 154 92L165 95L154 99C150 108 140 116 126 120C110 126 92 126 78 122L52 132Z"/><circle cx="147" cy="92" r="1.8" fill="#13213a"/></g></svg></div>
+      <div class="art"><img id="hero-logo" src="logo-640.webp" alt="Logo Solidarität mit der Ukraine e.V.: Herz in Blau und Gelb mit weißer Friedenstaube" width="640" height="535"></div>
     </div>
   </section>
 
@@ -384,7 +385,7 @@ try{const s=localStorage.getItem('smu-lang'); if(s==='uk') setLang('uk');}catch(
       inView('.reveal', (el)=>{ el.dataset.shown='1'; animate(el, {opacity:[0,1], y:[18,0]}, {duration:.6, easing:[.22,1,.36,1]}); }, {margin:'0px 0px -5% 0px'});
       // safety net: never leave content hidden
       setTimeout(()=>els.forEach(el=>{ if(!el.dataset.shown){ el.style.opacity='1'; el.style.transform='none'; } }), 2500);
-      animate('#hero-dove', {y:[4,-4]}, {duration:2.6, repeat:Infinity, repeatType:'mirror', easing:'ease-in-out'});
+      animate('#hero-logo', {y:[5,-5]}, {duration:2.6, repeat:Infinity, repeatType:'mirror', easing:'ease-in-out'});
     }
   }catch(e){ /* Motion nicht geladen: Inhalt bleibt sichtbar */ }
 </script>
